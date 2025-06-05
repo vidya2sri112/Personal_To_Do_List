@@ -1,0 +1,97 @@
+1. Add Task
+2. View Tasks
+3. Mark Task Completed
+4. Delete Task
+5. Edit Task
+6. Exit
+Choose an option: 
+1. Add Task
+2. View Tasks
+3. Mark Task Completed
+4. Delete Task
+5. Edit Task
+6. Exit
+Choose an option: Buy milk
+1. Add Task
+2. View Tasks
+3. Mark Task Completed
+4. Delete Task
+5. Edit Task
+6. Exit
+Choose an option: Buy milk from the store
+1. Add Task
+2. View Tasks
+3. Mark Task Completed
+4. Delete Task
+5. Edit Task
+6. Exit
+Choose an option: Grocery
+1. Add Task
+2. View Tasks
+3. Mark Task Completed
+4. Delete Task
+5. Edit Task
+6. Exit
+Choose an option: 1
+Enter task title: Walk the dog
+Enter task description: Take the dog for a 30-minute walk
+Enter task category: Personal
+Task added successfully!
+1. Add Task
+2. View Tasks
+3. Mark Task Completed
+4. Delete Task
+5. Edit Task
+6. Exit
+Choose an option: 2
+1. buy milk - buy milk from the store - grocery - Completed
+2. Walk the dog - Take the dog for a 30-minute walk - Personal - Not Completed
+1. Add Task
+2. View Tasks
+3. Mark Task Completed
+4. Delete Task
+5. Edit Task
+6. Exit
+Choose an option: 3
+Enter the task number to mark as completed: 2
+Task marked as completed successfully!
+1. Add Task
+2. View Tasks
+3. Mark Task Completed
+4. Delete Task
+5. Edit Task
+6. Exit
+Choose an option: 2
+1. buy milk - buy milk from the store - grocery - Completed
+2. Walk the dog - Take the dog for a 30-minute walk - Personal - Completed
+1. Add Task
+2. View Tasks
+3. Mark Task Completed
+4. Delete Task
+5. Edit Task
+6. Exit
+Choose an option: 5
+Enter the task number to edit: 1
+Enter new task title: Buy eggs
+Enter new task description: Buy eggs from the store
+Enter new task category: Grocery
+Task edited successfully!
+1. Add Task
+2. View Tasks
+3. Mark Task Completed
+4. Delete Task
+5. Edit Task
+6. Exit
+Choose an option: 2
+1. Buy eggs - Buy eggs from the store - Grocery - Completed
+2. Walk the dog - Take the dog for a 30-minute walk - Personal - Completed
+1. Add Task
+2. View Tasks
+3. Mark Task Completed
+4. Delete Task
+5. Edit Task
+6. Exit
+Choose an option: 6
+
+
+
